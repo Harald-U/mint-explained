@@ -43,7 +43,7 @@ Diese Einstellung nehmen wir i.d.R. im Linux-Café für Sie vor ...
 
 Die Paket-Quellen legen fest, von welchen Servern irgendwo auf der Welt ich Software-Updates herunterlade und installiere.
 
-Nach einer Neuinstallation bzw. nach einem Versions-Upgrade, d.h. dem Wechsel auf eine neue Version von Linux Mint, sind die Standard-Paket-Quellen eingetragen, die sind sehr weit weg von uns. Die Software-Aktualisierung weist uns darauf mit der Frage, ob wir die Spiegel-Server wechseln wollen, hin:
+Nach einer Neuinstallation bzw. nach einem Versions-Upgrade, d.h. dem Wechsel auf eine neue Version von Linux Mint, sind hier die Standard-Paket-Quellen eingetragen, die meist sehr weit entfernt sind. Die Software-Aktualisierung weist uns darauf mit der Frage, ob wir die Spiegel-Server wechseln wollen, hin:
 
 <img src="{{ site.baseurl }}/assets/images/software/mirror.png" alt="Mirror" width="500">
 
@@ -67,8 +67,15 @@ Die Entwickler von Linux Mint haben beschlossen, die Upgradestrategie von Mint z
 
 Die wesentlichen Änderungen sind:
 
-* Längere Entwicklungszyklen
-* Nächstes Release (Linux Mint 23) voraussichtlich im Dezember 2026
+* Längere Entwicklungszyklen (1 Jahr statt bisher 6 Monate)
+* Keine Zwischen-Releases (z.B. Linux Mint 27.1)
+* Die Nummer des Release ist die kommende Jahreszahl. Das erste Release nach diesem Schema 
+erschien im Dezember 2026 und ist demzufolge *Linux Mint 27*.
+
+Das Upgrade von Linux Mint 22.3 auf Linux Mint 27 ist 
+[hier](https://linuxmint-user-guide.readthedocs.io/en/latest/upgrade-to-mint-27.html){:target="_blank"} beschrieben. Die Anleitung für den Upgrade von früheren Releases ist
+[hier](https://linuxmint-user-guide.readthedocs.io/en/latest/upgrade.html){:target="_blank"}. 
+
 
 Die folgenden Infos werden für zukünftige Upgrades vermutlich nicht mehr gelten.
 

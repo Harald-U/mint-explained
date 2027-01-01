@@ -26,6 +26,10 @@ Hier finden sich alle möglichen Einstellungen für Menschen mit Beeinträchtigu
 
 <img src="{{ site.baseurl }}/assets/images/einstellungen/barrierefreiheit.png" alt="Barrierefreiheit" width="600">
 
+## Benutzerkontodetails
+
+Mein eigenes Linux-Mint-Konto, mit dem ich mich an Linux Mint anmelde (und nur dort, nicht irgendwo im Internet). Kontenname (nicht die Id zum Anmelden) und Passwort können geändert werden, außerdem kann man sich einen Avatar oder ein Bild verpassen …
+
 ## Bevorzugte Anwendungen
 
 Die Standard- oder Default Anwendungen. 
@@ -47,25 +51,13 @@ Den zweiten Punkt „Internetverbindung“ sollte man anlassen, vor allem wenn m
 
 Das sollte bei der Installation bereits korrekt gesetzt sein. Die Einstellungen für „Datum / Sekunden anzeigen“ beeinflussen die Uhr rechts unten in der Leiste.
 
-## Desklets, Eingabemethode, Erweiterungen, Fenster, Fensterkacheln
+## Desklets, Eingabemethode, Erweiterungen, Fenster
 
 Sind alle für fortgeschrittene Anwender … 
 
 ## Gesten
 
 Hier können Touchpad- und/oder Touchscreen-Gesten für 2, 3, 4 Finger aktiviert und konfiguriert werden. Anwender, die aus Richtung macOS kommen, werden das schätzen. Im Zweifel aber eher für fortgeschrittene Anwender …
-
-## Internet-Konten
-
-Falls man einen der entsprechenden Dienste verwendet, können hier die Online-Accounts eingetragen werden. Z.T verwendet die entsprechende Anwendung wie z.B. der Nextcloud-Desktop-Client die Anwendung Internet-Konten, um das Nextcloud-Anmeldekonto zu speichern.
-
-<img src="{{ site.baseurl }}/assets/images/einstellungen/online_accounts.png" alt="Default Apps" width="250">
-
-Sehr speziell und eher für fortgeschrittene Anwender.
-
-## Kontodetails
-
-Mein eigenes Linux-Mint-Konto, mit dem ich mich an Linux Mint anmelde (und nur dort, nicht irgendwo im Internet). Kontenname (nicht die Id zum Anmelden) und Passwort können geändert werden, außerdem kann man sich einen Avatar oder ein Bild verpassen …
 
 ## Leiste
 

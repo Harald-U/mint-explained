@@ -20,9 +20,9 @@ Funktionen, für die ich mich meist zusätzlich legitimieren muss, also FORTSCHR
 
 Aussehen und Verhalten des Bildschirms, der nach dem Start von Mint angezeigt wird und an dem man sich anmeldet. FORTSCHRITTLICH
 
-## Benutzer und Gruppen
+## Benutzer
 
-Verwalten von eben diesen.  FORTSCHRITTLICH
+Verwalten von Benutzern. Ist mittlerweile Bestandteil der "Systemverwaltung" weiter unten. Für erfahrene Benutzer.
 
 ## Fingerabdrücke
 
@@ -34,7 +34,7 @@ Falls der Rechner (Notebook) einen unterstützten Fingerabruckscanner hat, könn
 
 ## Firewall
 
-Linux Mint installiert immer die UFW, die „uncomplicated firewall“, die ist aber erst mal ausgeschaltet (und kann auch aus der Willkommen-Anwendung heraus eingeschaltet werden). Wenn man sie einschaltet, werden alle Zugriffe von außen abgelehnt (Eingehend: Verweigern), alle Zugriffe nach außen gehen durch (Ausgehend: Erlauben). Das sollte für die meisten Anwender ausreichen.
+Linux Mint installiert immer die UFW, die „**U**ncomplicated **F**ire**W**all“, die ist aber erst mal ausgeschaltet (und kann auch aus der Willkommen-Anwendung heraus eingeschaltet werden). Wenn man sie einschaltet, werden alle Zugriffe von außen abgelehnt (Eingehend: Verweigern), alle Zugriffe nach außen gehen durch (Ausgehend: Erlauben). Das sollte für die meisten Anwender ausreichen.
 
 <img src="{{ site.baseurl }}/assets/images/verwaltung/firewall.png" alt="Firewall" width="400">
 
@@ -46,7 +46,7 @@ Siehe Kapitel [Paket-Quellen](https://harald-u.github.io/mint-explained/docs/upd
 
 ## Systemverwaltung
 
-FORTSCHRITTLICH! Einstellungen des Boot-Menüs (GRUB).
+FORTSCHRITTLICH! Einstellungen des Boot-Menüs (GRUB), Auswahl der Kernel-Versionen, Umgebungsvariable.
 
 ## Treiberverwaltung
 
