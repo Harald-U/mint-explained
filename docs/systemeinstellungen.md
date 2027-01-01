@@ -7,7 +7,7 @@ layout: default
 
 # Linux Mint Systemeinstellungen erklärt
 
-*Das Dokument beschreibt die Systemeinstellungen von Linux Mint 22.3 "Zena"*
+*Das Dokument beschreibt die Systemeinstellungen von Linux Mint 27 "Adrien"*
 
 Die Systemeinstellungen sind die zentrale Stelle zur Konfiguration von Cinnamon. Man findet sie über das **Mint Menü**, den Knopf ganz links in der Leiste am unteren Bildschirmrand &#x2460;.
 
