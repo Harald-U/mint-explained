@@ -18,7 +18,7 @@ Oder man geht über die Kategorie „Einstellungen“ &#x2462;, dann bekommt man
 
 Wir gehen in diesem Dokument über das Programm „Systemeinstellungen“ &#x2461;:
 
-<img src="{{ site.baseurl }}/assets/images/Systemeinstellungen.png" alt="Linux Mint Menu" width="500">
+<img src="{{ site.baseurl }}/assets/images/Systemeinstellungen.png" alt="Linux Mint Menu" width="750">
 
 Wir werden hier nicht jede der Optionen im Detail erklären, sondern nur diejenigen, die wir als wichtig für einen „Linux Mint-Anfänger“ beachten.  Die anderen werden kurz erwähnt und als „fortgeschritten“ markiert.
 
